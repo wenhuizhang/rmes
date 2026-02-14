@@ -144,3 +144,40 @@ pip install -r requirements-dev.txt
 python -m pytest tests/ -v -m "not integration"   # unit tests only
 python -m pytest tests/ -v                        # include integration (uses demo/sample_video.mp4 if present)
 ```
+
+---
+
+## Docker
+
+One image runs **both** the **video emotion recognition** CLI and the **hostility web app** (and supports the RMES `web_app.py` stack). Uses `opencv-python-headless` and Python 3.11.
+
+**Build**
+
+```bash
+docker build -t rmes .
+```
+
+**Run the hostility web app (default)**
+
+```bash
+docker run -p 5001:5001 rmes
+# Open http://localhost:5001
+```
+
+**Run with host camera (Linux)**
+
+```bash
+docker run -p 5001:5001 --device /dev/video0:/dev/video0 rmes
+```
+
+**Run the RMES spotting web app (port 5000)**
+
+```bash
+docker run -p 5000:5000 rmes python web_app.py --host 0.0.0.0 --port 5000
+```
+
+**Run video emotion recognition on a file**
+
+```bash
+docker run -v /path/to/your/video.mp4:/data/video.mp4 rmes python video_emotion_recognition.py /data/video.mp4
+```

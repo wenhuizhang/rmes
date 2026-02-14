@@ -1,0 +1,8 @@
+# Single requirements file for Docker: recognition CLI + hostility web app (and RMES web app deps)
+# opencv-python-headless: smaller image, no GUI; VideoCapture works with device passthrough
+opencv-python-headless>=4.8.0
+numpy>=1.20.0
+deepface>=0.0.79
+flask>=2.0.0
+scipy>=1.7.0
+imutils>=0.5.4
