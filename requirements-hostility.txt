@@ -1,0 +1,7 @@
+# Hostility detection app: live camera + workflow website
+# Install: pip install -r requirements-hostility.txt
+# Uses MacBook (or default) camera; requires opencv-python (not headless) for camera access.
+
+flask>=2.0.0
+opencv-python>=4.8.0
+deepface>=0.0.79
