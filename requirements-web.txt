@@ -1,0 +1,10 @@
+# RMES web app: real-time micro-expression spotting (Flask + webcam)
+# Install: pip install -r requirements-web.txt
+# Note: dlib requires CMake. If you cannot install dlib, the app runs with face crop only (no landmarks).
+
+flask>=2.0.0
+opencv-python>=4.8.0
+numpy>=1.20.0
+scipy>=1.7.0
+imutils>=0.5.4
+dlib>=19.24.0
