@@ -1,0 +1,8 @@
+# Video I/O and image processing
+opencv-python-headless>=4.8.0
+
+# Face and emotion recognition (includes face detection + emotion model)
+deepface>=0.0.79
+
+# Optional: lighter alternative for face detection
+# face-recognition>=1.3.0
